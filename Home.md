@@ -1,169 +1,534 @@
-# VRising Drop Tables
+# VRising Drop Tables Index
 
-This document contains all drop tables and their hierarchical structures in VRising.
+This is the main index for all VRising drop tables. Click on any drop table name to view its details.
 
-## Legend
-- 🎲 **Drop Group** - Contains nested drop tables
-- 📦 **Item** - Individual items that can be dropped
-- 👤 **Unit** - Creatures/NPCs that can spawn
-- **Percentage** - Drop chance/probability
-- **Quantity** - Number of items/units
+**Total Drop Tables:** 526
 
----
+## Drop Tables
 
-<details>
-<summary><strong>DT_Breakable_General_Urn_T01 PrefabGuid(1839404165)</strong></summary>
-
-- **40.0%** 🎲 **1x Group** - `DG_Breakable_T01_Graveyard_Urn PrefabGuid(1294731904)`
-  <details>
-  <summary>📂 <strong>DG_Breakable_T01_Graveyard_Urn PrefabGuid(1294731904)</strong> (4 entries)</summary>
-
-  - **40.8%** 📦 **10x Item** - *Stone* `Item_Ingredient_Stone PrefabGuid(-1531666018)`
-  - **40.8%** 📦 **10x Item** - *Bone* `Item_Ingredient_Bone PrefabGuid(1821405450)`
-  - **14.3%** 📦 **20x Item** - *Quartz* `Item_Ingredient_Mineral_Quartz PrefabGuid(-1583485601)`
-  - **4.1%** 🎲 **1x Group** - `DG_Shared_Gems_T01 PrefabGuid(-1897530180)`
-    <details>
-    <summary>📂 <strong>DG_Shared_Gems_T01 PrefabGuid(-1897530180)</strong> (6 entries)</summary>
-
-    - **16.7%** 📦 **1x Item** - *Crude Amethyst* `Item_Ingredient_Gem_Amethyst_T01 PrefabGuid(225530658)`
-    - **16.7%** 📦 **1x Item** - *Crude Emerald* `Item_Ingredient_Gem_Emerald_T01 PrefabGuid(-237441421)`
-    - **16.7%** 📦 **1x Item** - *Crude Miststone* `Item_Ingredient_Gem_Miststone_T01 PrefabGuid(-1129708579)`
-    - **16.7%** 📦 **1x Item** - *Crude Ruby* `Item_Ingredient_Gem_Ruby_T01 PrefabGuid(287586809)`
-    - **16.7%** 📦 **1x Item** - *Crude Sapphire* `Item_Ingredient_Gem_Sapphire_T01 PrefabGuid(552409457)`
-    - **16.7%** 📦 **1x Item** - *Crude Topaz* `Item_Ingredient_Gem_Topaz_T01 PrefabGuid(867351268)`
-
-    </details>
-
-
-  </details>
-
-- **0.8%** 🎲 **1x Group** - `DG_Tech_General_Early PrefabGuid(204167049)`
-  <details>
-  <summary>📂 <strong>DG_Tech_General_Early PrefabGuid(204167049)</strong> (5 entries)</summary>
-
-  - **40.3%** 🎲 **1x Group** - `DG_Tech_Equipment_T04 PrefabGuid(1173910708)`
-    <details>
-    <summary>📂 <strong>DG_Tech_Equipment_T04 PrefabGuid(1173910708)</strong> (2 entries)</summary>
-
-    - **63.0%** 🎲 **1x Group** - `DG_Tech_Armor_T04 PrefabGuid(38652344)`
-      <details>
-      <summary>📂 <strong>DG_Tech_Armor_T04 PrefabGuid(38652344)</strong> (4 entries)</summary>
-
-      - **25.0%** 🎲 **1x Group** - `DG_Tech_ArmorSet_T04_Brute PrefabGuid(1000749201)`
-        <details>
-        <summary>📂 <strong>DG_Tech_ArmorSet_T04_Brute PrefabGuid(1000749201)</strong> (4 entries)</summary>
-
-        - **25.0%** 📦 **1x Item** - *Book Marauder Vest* `Item_Ingredient_Book_Armor_Chest_T04_Brute PrefabGuid(1850873910)`
-        - **25.0%** 📦 **1x Item** - *Book Marauder Leggings* `Item_Ingredient_Book_Armor_Legs_T04_Brute PrefabGuid(1172935197)`
-        - **25.0%** 📦 **1x Item** - *Book Marauder Gloves* `Item_Ingredient_Book_Armor_Gloves_T04_Brute PrefabGuid(-764630320)`
-        - **25.0%** 📦 **1x Item** - *Book Marauder Boots* `Item_Ingredient_Book_Armor_Boots_T04_Brute PrefabGuid(362386181)`
-
-        </details>
-
-      - **25.0%** 🎲 **1x Group** - `DG_Tech_ArmorSet_T04_Rogue PrefabGuid(719472173)`
-        <details>
-        <summary>📂 <strong>DG_Tech_ArmorSet_T04_Rogue PrefabGuid(719472173)</strong> (4 entries)</summary>
-
-        - **25.0%** 📦 **1x Item** - *Book Shadewalker Vest* `Item_Ingredient_Book_Armor_Chest_T04_Rogue PrefabGuid(-849449432)`
-        - **25.0%** 📦 **1x Item** - *Book Shadewalker Leggings* `Item_Ingredient_Book_Armor_Legs_T04_Rogue PrefabGuid(1364444719)`
-        - **25.0%** 📦 **1x Item** - *Book Shadewalker Gloves* `Item_Ingredient_Book_Armor_Gloves_T04_Rogue PrefabGuid(1014370193)`
-        - **25.0%** 📦 **1x Item** - *Book Shadewalker Boots* `Item_Ingredient_Book_Armor_Boots_T04_Rogue PrefabGuid(-383004511)`
-
-        </details>
-
-      - **25.0%** 🎲 **1x Group** - `DG_Tech_ArmorSet_T04_Scholar PrefabGuid(1215478674)`
-        <details>
-        <summary>📂 <strong>DG_Tech_ArmorSet_T04_Scholar PrefabGuid(1215478674)</strong> (4 entries)</summary>
-
-        - **25.0%** 📦 **1x Item** - *Book Warlock Vest* `Item_Ingredient_Book_Armor_Chest_T04_Scholar PrefabGuid(2025615662)`
-        - **25.0%** 📦 **1x Item** - *Book Warlock  Leggings* `Item_Ingredient_Book_Armor_Legs_T04_Scholar PrefabGuid(-117205517)`
-        - **25.0%** 📦 **1x Item** - *Book Warlock Gloves* `Item_Ingredient_Book_Armor_Gloves_T04_Scholar PrefabGuid(1840869087)`
-        - **25.0%** 📦 **1x Item** - *Book Warlock Boots* `Item_Ingredient_Book_Armor_Boots_T04_Scholar PrefabGuid(-1601304786)`
-
-        </details>
-
-      - **25.0%** 🎲 **1x Group** - `DG_Tech_ArmorSet_T04_Warrior PrefabGuid(-1286380129)`
-        <details>
-        <summary>📂 <strong>DG_Tech_ArmorSet_T04_Warrior PrefabGuid(-1286380129)</strong> (4 entries)</summary>
-
-        - **25.0%** 📦 **1x Item** - *Book Grim Ranger Vest* `Item_Ingredient_Book_Armor_Chest_T04_Warrior PrefabGuid(1753801067)`
-        - **25.0%** 📦 **1x Item** - *Book Grim Ranger Leggings* `Item_Ingredient_Book_Armor_Legs_T04_Warrior PrefabGuid(347441899)`
-        - **25.0%** 📦 **1x Item** - *Book Grim Ranger Gloves* `Item_Ingredient_Book_Armor_Gloves_T04_Warrior PrefabGuid(-1242910338)`
-        - **25.0%** 📦 **1x Item** - *Book Grim Ranger Boots* `Item_Ingredient_Book_Armor_Boots_T04_Warrior PrefabGuid(-668460646)`
-
-        </details>
-
-
-      </details>
-
-    - **37.0%** 🎲 **1x Group** - `DG_Tech_Weapons_T04 PrefabGuid(-1034484734)`
-      <details>
-      <summary>📂 <strong>DG_Tech_Weapons_T04 PrefabGuid(-1034484734)</strong> (6 entries)</summary>
-
-      - **16.7%** 📦 **1x Item** - *Book Merciless Copper Sword* `Item_Ingredient_Book_Weapon_Sword_T04 PrefabGuid(-1455124124)`
-      - **16.7%** 📦 **1x Item** - *Book Merciless Copper Axes* `Item_Ingredient_Book_Weapon_Axe_T04 PrefabGuid(660670410)`
-      - **16.7%** 📦 **1x Item** - *Book Merciless Copper Mace* `Item_Ingredient_Book_Weapon_Mace_T04 PrefabGuid(-1003381140)`
-      - **16.7%** 📦 **1x Item** - *Book Merciless Copper Spear* `Item_Ingredient_Book_Weapon_Spear_T04 PrefabGuid(-1690985210)`
-      - **16.7%** 📦 **1x Item** - *Book Merciless Copper Crossbow* `Item_Ingredient_Book_Weapon_Crossbow_T04 PrefabGuid(-192381912)`
-      - **16.7%** 📦 **1x Item** - *Book Merciless Copper Longbow* `Item_Ingredient_Book_Weapon_Longbow_T04 PrefabGuid(460843266)`
-
-      </details>
-
-
-    </details>
-
-  - **24.2%** 🎲 **1x Group** - `DG_Tech_Structures_Early PrefabGuid(-1455022078)`
-    <details>
-    <summary>📂 <strong>DG_Tech_Structures_Early PrefabGuid(-1455022078)</strong> (10 entries)</summary>
-
-    - **10.0%** 📦 **1x Item** - *Book Assortment of fine Paintings* `Item_Ingredient_Book_Structure_Paintings_T01 PrefabGuid(38319072)`
-    - **10.0%** 📦 **1x Item** - *Book Vases and Plants* `Item_Ingredient_Book_Structure_Vases_T01 PrefabGuid(1428883363)`
-    - **10.0%** 📦 **1x Item** - *Book Gravel Paths* `Item_Ingredient_Book_Structure_Path_Dirt_T01 PrefabGuid(-94650344)`
-    - **10.0%** 📦 **1x Item** - *Book Water Well* `Item_Ingredient_Book_Structure_Well_T01 PrefabGuid(-1205373095)`
-    - **10.0%** 📦 **1x Item** - *Book Stone Ornaments* `Item_Ingredient_Book_Structure_StoneOrnaments_T01 PrefabGuid(-449615886)`
-    - **10.0%** 📦 **1x Item** - *Book Assortment of Windows* `Item_Ingredient_Book_Structure_Windows_T01 PrefabGuid(1905539368)`
-    - **10.0%** 📦 **1x Item** - *Book 'Hearth' Wall Panels* `Item_Ingredient_Book_Structure_Wallpaper_WoodPanel_T01 PrefabGuid(-106224889)`
-    - **10.0%** 📦 **1x Item** - *Book Decorative Stone Walls* `Item_Ingredient_Book_Structure_Wallpaper_Bricks_T01 PrefabGuid(-1957642407)`
-    - **10.0%** 📦 **1x Item** - *Book Simple Garden Planters* `Item_Ingredient_Book_Structure_GardenPlanters_T01 PrefabGuid(1307976528)`
-    - **10.0%** 📦 **1x Item** - *Book Simple Carpets* `Item_Ingredient_Book_Structure_Carpets_T01 PrefabGuid(1383064284)`
-
-    </details>
-
-  - **16.1%** 🎲 **1x Group** - `DG_Tech_Magic_T04 PrefabGuid(-875230249)`
-    <details>
-    <summary>📂 <strong>DG_Tech_Magic_T04 PrefabGuid(-875230249)</strong> (6 entries)</summary>
-
-    - **16.7%** 📦 **1x Item** - *Book Ring of the Dawnrunner* `Item_Ingredient_Book_MagicSource_T04_EmberChain PrefabGuid(-1542642288)`
-    - **16.7%** 📦 **1x Item** - *Book Ring of the Warlock* `Item_Ingredient_Book_MagicSource_T04_FrozenEye PrefabGuid(-1913800363)`
-    - **16.7%** 📦 **1x Item** - *Book Ring of the Spellweaver* `Item_Ingredient_Book_MagicSource_T04_MistSignet PrefabGuid(1310923765)`
-    - **16.7%** 📦 **1x Item** - *Book Ring of the Duskwatcher* `Item_Ingredient_Book_MagicSource_T04_Duskwatcher PrefabGuid(-293419350)`
-    - **16.7%** 📦 **1x Item** - *Book Ring of the Warrior* `Item_Ingredient_Book_MagicSource_T04_RubyRing PrefabGuid(350769859)`
-    - **16.7%** 📦 **1x Item** - *Book Ring of the Sorcerer* `Item_Ingredient_Book_MagicSource_T04_SorcererRing PrefabGuid(1458090717)`
-
-    </details>
-
-  - **11.3%** 🎲 **1x Group** - `DG_Tech_Floors_Early PrefabGuid(-1484409463)`
-    <details>
-    <summary>📂 <strong>DG_Tech_Floors_Early PrefabGuid(-1484409463)</strong> (2 entries)</summary>
-
-    - **50.0%** 📦 **1x Item** - *Book Forge Flooring* `Item_Ingredient_Book_Floor_Forge PrefabGuid(-1233700610)`
-    - **50.0%** 📦 **1x Item** - *Book Alchemy Lab Flooring* `Item_Ingredient_Book_Floor_AlchemyLab PrefabGuid(978074988)`
-
-    </details>
-
-  - **8.1%** 🎲 **1x Group** - `DG_Tech_Consumables_Early PrefabGuid(-1793736962)`
-    <details>
-    <summary>📂 <strong>DG_Tech_Consumables_Early PrefabGuid(-1793736962)</strong> (4 entries)</summary>
-
-    - **25.0%** 📦 **1x Item** - *Book Brew of Ferocity* `Item_Ingredient_Book_Consumable_PhysicalPower_T01 PrefabGuid(1556544548)`
-    - **25.0%** 📦 **1x Item** - *Book Enchanted Brew* `Item_Ingredient_Book_Consumable_SpellPower_T01 PrefabGuid(492964298)`
-    - **25.0%** 📦 **1x Item** - *Book Minor Sun Resistance Brew* `Item_Ingredient_Book_Consumable_SunResistance_T01 PrefabGuid(756555009)`
-    - **25.0%** 📦 **1x Item** - *Book Silver Resistance Brew* `Item_Ingredient_Book_Consumable_SilverBrew_T01 PrefabGuid(-1269116849)`
-
-    </details>
-
-
-  </details>
-
-
-</details>
+- [DT_Breakable_General_Urn_T01](DT-Breakable-General-Urn-T01)
+- [DT_Breakable_Graveyard_Tombstone_T01](DT-Breakable-Graveyard-Tombstone-T01)
+- [DT_Breakable_StartGraveyard_Urn_T01](DT-Breakable-StartGraveyard-Urn-T01)
+- [DT_Breakables_SpiderCocoon_MicroPOI_Bandits](DT-Breakables-SpiderCocoon-MicroPOI-Bandits)
+- [DT_Breakables_SpiderCocoon](DT-Breakables-SpiderCocoon)
+- [DT_Breakables_T01_General_AnimalCamp](DT-Breakables-T01-General-AnimalCamp)
+- [DT_Breakables_T01_General_Blacksmith](DT-Breakables-T01-General-Blacksmith)
+- [DT_Breakables_T01_General_CopperQuarry](DT-Breakables-T01-General-CopperQuarry)
+- [DT_Breakables_T01_General_Fisherman](DT-Breakables-T01-General-Fisherman)
+- [DT_Breakables_T01_General_LumberjackCamp](DT-Breakables-T01-General-LumberjackCamp)
+- [DT_Breakables_T01_General_Magic](DT-Breakables-T01-General-Magic)
+- [DT_Breakables_T01_General_SulfurQuarry](DT-Breakables-T01-General-SulfurQuarry)
+- [DT_Breakables_T01_General_Tailoring](DT-Breakables-T01-General-Tailoring)
+- [DT_Breakables_T01_General](DT-Breakables-T01-General)
+- [DT_Breakables_T02_General_Blacksmith](DT-Breakables-T02-General-Blacksmith)
+- [DT_Breakables_T02_General_Farms](DT-Breakables-T02-General-Farms)
+- [DT_Breakables_T02_General_Gloomrot_Factory](DT-Breakables-T02-General-Gloomrot-Factory)
+- [DT_Breakables_T02_General_Gloomrot_SludgePool](DT-Breakables-T02-General-Gloomrot-SludgePool)
+- [DT_Breakables_T02_General_Gloomrot_South](DT-Breakables-T02-General-Gloomrot-South)
+- [DT_Breakables_T02_General_IronMines](DT-Breakables-T02-General-IronMines)
+- [DT_Breakables_T02_General_Magic](DT-Breakables-T02-General-Magic)
+- [DT_Breakables_T02_General_MilitiaCrate](DT-Breakables-T02-General-MilitiaCrate)
+- [DT_Breakables_T02_General_MilitiaFort](DT-Breakables-T02-General-MilitiaFort)
+- [DT_Breakables_T02_General_Noctem](DT-Breakables-T02-General-Noctem)
+- [DT_Breakables_T02_General_QuartzQuarry](DT-Breakables-T02-General-QuartzQuarry)
+- [DT_Breakables_T02_General_Tailoring](DT-Breakables-T02-General-Tailoring)
+- [DT_Breakables_T02_General_Village_Fish](DT-Breakables-T02-General-Village-Fish)
+- [DT_Breakables_T02_General](DT-Breakables-T02-General)
+- [DT_Breakables_T02_Noctem_Crystal_T01](DT-Breakables-T02-Noctem-Crystal-T01)
+- [DT_Breakables_T03_General_Blacksmith](DT-Breakables-T03-General-Blacksmith)
+- [DT_Breakables_T03_General_Cursed](DT-Breakables-T03-General-Cursed)
+- [DT_Breakables_T03_General_Gloomrot_North](DT-Breakables-T03-General-Gloomrot-North)
+- [DT_Breakables_T03_General_Harbor](DT-Breakables-T03-General-Harbor)
+- [DT_Breakables_T03_General_Magic](DT-Breakables-T03-General-Magic)
+- [DT_Breakables_T03_General_SilverMine](DT-Breakables-T03-General-SilverMine)
+- [DT_Breakables_T03_General_StrongBlade_Carver](DT-Breakables-T03-General-StrongBlade-Carver)
+- [DT_Breakables_T03_General_StrongBlade_Disembark](DT-Breakables-T03-General-StrongBlade-Disembark)
+- [DT_Breakables_T03_General_StrongBlade_EmeryCrate](DT-Breakables-T03-General-StrongBlade-EmeryCrate)
+- [DT_Breakables_T03_General_StrongBlade](DT-Breakables-T03-General-StrongBlade)
+- [DT_Breakables_T03_General_Tailoring](DT-Breakables-T03-General-Tailoring)
+- [DT_Breakables_T03_General](DT-Breakables-T03-General)
+- [DT_Breakables_T04_General_Blacksmith](DT-Breakables-T04-General-Blacksmith)
+- [DT_Breakables_T04_General_Magic](DT-Breakables-T04-General-Magic)
+- [DT_Breakables_T04_General_Tailoring](DT-Breakables-T04-General-Tailoring)
+- [DT_Breakables_T04_General](DT-Breakables-T04-General)
+- [DT_Breakables_T04_Noctem_Crystal_T02](DT-Breakables-T04-Noctem-Crystal-T02)
+- [DT_Carriage_T01_Animal](DT-Carriage-T01-Animal)
+- [DT_Carriage_T01_Copper](DT-Carriage-T01-Copper)
+- [DT_Carriage_T01_Plank](DT-Carriage-T01-Plank)
+- [DT_Carriage_T01_Sulfur](DT-Carriage-T01-Sulfur)
+- [DT_Carriage_T02_Cotton](DT-Carriage-T02-Cotton)
+- [DT_Carriage_T02_Iron](DT-Carriage-T02-Iron)
+- [DT_Carriage_T02_Quartz](DT-Carriage-T02-Quartz)
+- [DT_Carriage_T03_CorruptedSap](DT-Carriage-T03-CorruptedSap)
+- [DT_Carriage_T03_Emery](DT-Carriage-T03-Emery)
+- [DT_Carriage_T03_Grapes](DT-Carriage-T03-Grapes)
+- [DT_Carriage_T03_Legion](DT-Carriage-T03-Legion)
+- [DT_Carriage_T03_Mutant](DT-Carriage-T03-Mutant)
+- [DT_Carriage_T03_Silver](DT-Carriage-T03-Silver)
+- [DT_Container_T01_Bookshelf_Poor](DT-Container-T01-Bookshelf-Poor)
+- [DT_Container_T01_Bookshelf](DT-Container-T01-Bookshelf)
+- [DT_Container_T01_General](DT-Container-T01-General)
+- [DT_Container_T01_Graveyard](DT-Container-T01-Graveyard)
+- [DT_Container_T01_Misc](DT-Container-T01-Misc)
+- [DT_Container_T01_Sarcofag_Big](DT-Container-T01-Sarcofag-Big)
+- [DT_Container_T01_Sarcofag_Graveyard_Start](DT-Container-T01-Sarcofag-Graveyard-Start)
+- [DT_Container_T01_Sarcofag](DT-Container-T01-Sarcofag)
+- [DT_Container_T02_Sarcofag](DT-Container-T02-Sarcofag)
+- [DT_Fish_Cursed_Standard_01](DT-Fish-Cursed-Standard-01)
+- [DT_Fish_Dunley_Standard_01](DT-Fish-Dunley-Standard-01)
+- [DT_Fish_Farbane_Standard_01](DT-Fish-Farbane-Standard-01)
+- [DT_Fish_General_Standard_01](DT-Fish-General-Standard-01)
+- [DT_Fish_Gloomrot_Standard_01](DT-Fish-Gloomrot-Standard-01)
+- [DT_Fish_Silverlight_Standard_01](DT-Fish-Silverlight-Standard-01)
+- [DT_Fish_StrongBlade_Standard_01](DT-Fish-StrongBlade-Standard-01)
+- [DT_Mission_T01_Farbane_SimulateOnly](DT-Mission-T01-Farbane-SimulateOnly)
+- [DT_Mission_T02_Dunley_SimulateOnly](DT-Mission-T02-Dunley-SimulateOnly)
+- [DT_Mission_T03_Cursed_SimulateOnly](DT-Mission-T03-Cursed-SimulateOnly)
+- [DT_Mission_T04_Silverlight_SimulateOnly](DT-Mission-T04-Silverlight-SimulateOnly)
+- [DT_Missions_Cursed_AncientVillage](DT-Missions-Cursed-AncientVillage)
+- [DT_Missions_Cursed_Forest](DT-Missions-Cursed-Forest)
+- [DT_Missions_Cursed_SpiderCave](DT-Missions-Cursed-SpiderCave)
+- [DT_Missions_Cursed_Swamp](DT-Missions-Cursed-Swamp)
+- [DT_Missions_Dunley_ChurchOfTheDamned](DT-Missions-Dunley-ChurchOfTheDamned)
+- [DT_Missions_Dunley_CottonFarm](DT-Missions-Dunley-CottonFarm)
+- [DT_Missions_Dunley_IronMine](DT-Missions-Dunley-IronMine)
+- [DT_Missions_Dunley_MilitiaFort](DT-Missions-Dunley-MilitiaFort)
+- [DT_Missions_Dunley_Monastery](DT-Missions-Dunley-Monastery)
+- [DT_Missions_Dunley_Mountains](DT-Missions-Dunley-Mountains)
+- [DT_Missions_Dunley_QuartzQuarry](DT-Missions-Dunley-QuartzQuarry)
+- [DT_Missions_Dunley_Village_Dawnbreak](DT-Missions-Dunley-Village-Dawnbreak)
+- [DT_Missions_Dunley_Village_Mosswick](DT-Missions-Dunley-Village-Mosswick)
+- [DT_Missions_Farbane_AnimalCamp](DT-Missions-Farbane-AnimalCamp)
+- [DT_Missions_Farbane_BanditForge](DT-Missions-Farbane-BanditForge)
+- [DT_Missions_Farbane_BanditFortress](DT-Missions-Farbane-BanditFortress)
+- [DT_Missions_Farbane_CopperQuarry](DT-Missions-Farbane-CopperQuarry)
+- [DT_Missions_Farbane_Fisherman](DT-Missions-Farbane-Fisherman)
+- [DT_Missions_Farbane_FlowerMeadows](DT-Missions-Farbane-FlowerMeadows)
+- [DT_Missions_Farbane_HauntedGraveyard](DT-Missions-Farbane-HauntedGraveyard)
+- [DT_Missions_Farbane_LumberjackCamp](DT-Missions-Farbane-LumberjackCamp)
+- [DT_Missions_Farbane_SulfurQuarry](DT-Missions-Farbane-SulfurQuarry)
+- [DT_Missions_Gloomrot_CoilFactory](DT-Missions-Gloomrot-CoilFactory)
+- [DT_Missions_Gloomrot_Lab](DT-Missions-Gloomrot-Lab)
+- [DT_Missions_Gloomrot_Mine](DT-Missions-Gloomrot-Mine)
+- [DT_Missions_Gloomrot_PestPools](DT-Missions-Gloomrot-PestPools)
+- [DT_Missions_Gloomrot_PowerPlant](DT-Missions-Gloomrot-PowerPlant)
+- [DT_Missions_Gloomrot_Village](DT-Missions-Gloomrot-Village)
+- [DT_Missions_HallowedMountain_Mountain](DT-Missions-HallowedMountain-Mountain)
+- [DT_Missions_Noctem_Garden](DT-Missions-Noctem-Garden)
+- [DT_Missions_Noctem_Ruins](DT-Missions-Noctem-Ruins)
+- [DT_Missions_Silverlight_ArchmagePOI](DT-Missions-Silverlight-ArchmagePOI)
+- [DT_Missions_Silverlight_BrighthavenCathedral](DT-Missions-Silverlight-BrighthavenCathedral)
+- [DT_Missions_Silverlight_BrighthavenHarbor](DT-Missions-Silverlight-BrighthavenHarbor)
+- [DT_Missions_Silverlight_BrighthavenSlums](DT-Missions-Silverlight-BrighthavenSlums)
+- [DT_Missions_Silverlight_BrighthavenSquare](DT-Missions-Silverlight-BrighthavenSquare)
+- [DT_Missions_Silverlight_HarpyNest](DT-Missions-Silverlight-HarpyNest)
+- [DT_Missions_Silverlight_SilverMines](DT-Missions-Silverlight-SilverMines)
+- [DT_Missions_Silverlight_Vineyard](DT-Missions-Silverlight-Vineyard)
+- [DT_Missions_Strongblade_Bastion](DT-Missions-Strongblade-Bastion)
+- [DT_Missions_Strongblade_CarversLoggingOutpost](DT-Missions-Strongblade-CarversLoggingOutpost)
+- [DT_Missions_Strongblade_MixingOutpost](DT-Missions-Strongblade-MixingOutpost)
+- [DT_Missions_Strongblade_Shoreline](DT-Missions-Strongblade-Shoreline)
+- [DT_Pickup_Flower_Castle_T01_BleedingHeart](DT-Pickup-Flower-Castle-T01-BleedingHeart)
+- [DT_Pickup_Flower_Castle_T01_BloodRose](DT-Pickup-Flower-Castle-T01-BloodRose)
+- [DT_Pickup_Flower_Castle_T01_CorruptedFlower](DT-Pickup-Flower-Castle-T01-CorruptedFlower)
+- [DT_Pickup_Flower_Castle_T01_Cotton](DT-Pickup-Flower-Castle-T01-Cotton)
+- [DT_Pickup_Flower_Castle_T01_FireBlossom](DT-Pickup-Flower-Castle-T01-FireBlossom)
+- [DT_Pickup_Flower_Castle_T01_GhostShroom](DT-Pickup-Flower-Castle-T01-GhostShroom)
+- [DT_Pickup_Flower_Castle_T01_Grapes](DT-Pickup-Flower-Castle-T01-Grapes)
+- [DT_Pickup_Flower_Castle_T01_HellsClarion](DT-Pickup-Flower-Castle-T01-HellsClarion)
+- [DT_Pickup_Flower_Castle_T01_Lotus](DT-Pickup-Flower-Castle-T01-Lotus)
+- [DT_Pickup_Flower_Castle_T01_MourningLily](DT-Pickup-Flower-Castle-T01-MourningLily)
+- [DT_Pickup_Flower_Castle_T01_SnowFlower_Castle](DT-Pickup-Flower-Castle-T01-SnowFlower-Castle)
+- [DT_Pickup_Flower_Castle_T01_SunFlower_Castle](DT-Pickup-Flower-Castle-T01-SunFlower-Castle)
+- [DT_Pickup_Flower_Castle_T01_Thistle](DT-Pickup-Flower-Castle-T01-Thistle)
+- [DT_Pickup_Flower_Castle_T01_TrippyShroom](DT-Pickup-Flower-Castle-T01-TrippyShroom)
+- [DT_Pickup_Flower_Pollen](DT-Pickup-Flower-Pollen)
+- [DT_Pickup_Flower_T01_BleedingHeart](DT-Pickup-Flower-T01-BleedingHeart)
+- [DT_Pickup_Flower_T01_BloodRose](DT-Pickup-Flower-T01-BloodRose)
+- [DT_Pickup_Flower_T01_CorruptedFlower](DT-Pickup-Flower-T01-CorruptedFlower)
+- [DT_Pickup_Flower_T01_Cotton](DT-Pickup-Flower-T01-Cotton)
+- [DT_Pickup_Flower_T01_FireBlossom](DT-Pickup-Flower-T01-FireBlossom)
+- [DT_Pickup_Flower_T01_GhostShroom](DT-Pickup-Flower-T01-GhostShroom)
+- [DT_Pickup_Flower_T01_Grapes_Harvested](DT-Pickup-Flower-T01-Grapes-Harvested)
+- [DT_Pickup_Flower_T01_Grapes](DT-Pickup-Flower-T01-Grapes)
+- [DT_Pickup_Flower_T01_HellsClarion](DT-Pickup-Flower-T01-HellsClarion)
+- [DT_Pickup_Flower_T01_Lotus](DT-Pickup-Flower-T01-Lotus)
+- [DT_Pickup_Flower_T01_MourningLily](DT-Pickup-Flower-T01-MourningLily)
+- [DT_Pickup_Flower_T01_SnowFlower](DT-Pickup-Flower-T01-SnowFlower)
+- [DT_Pickup_Flower_T01_Sunflower](DT-Pickup-Flower-T01-Sunflower)
+- [DT_Pickup_Flower_T01_Thistle](DT-Pickup-Flower-T01-Thistle)
+- [DT_Pickup_Flower_T01_TrippyShroom](DT-Pickup-Flower-T01-TrippyShroom)
+- [DT_Pickup_T01_Bones](DT-Pickup-T01-Bones)
+- [DT_Pickup_T01_BonesCarcass](DT-Pickup-T01-BonesCarcass)
+- [DT_Pickup_T01_Hides](DT-Pickup-T01-Hides)
+- [DT_Pickup_T01_PlantFiber_NotGuaranteed](DT-Pickup-T01-PlantFiber-NotGuaranteed)
+- [DT_Pickup_T01_PlantFiber](DT-Pickup-T01-PlantFiber)
+- [DT_Pickup_T01_Rat](DT-Pickup-T01-Rat)
+- [DT_Pickup_T03_SilkWorm](DT-Pickup-T03-SilkWorm)
+- [DT_Resource_Bush_Cotton](DT-Resource-Bush-Cotton)
+- [DT_Resource_Bush_General](DT-Resource-Bush-General)
+- [DT_Resource_Emery_Erruption_Elemental](DT-Resource-Emery-Erruption-Elemental)
+- [DT_Resource_Emery_Erruption_Golem](DT-Resource-Emery-Erruption-Golem)
+- [DT_Resource_FarmRuins_Rock_General](DT-Resource-FarmRuins-Rock-General)
+- [DT_Resource_Tree_Corrupted](DT-Resource-Tree-Corrupted)
+- [DT_Resource_Tree_Curse](DT-Resource-Tree-Curse)
+- [DT_Resource_Tree_Destroy_Rare](DT-Resource-Tree-Destroy-Rare)
+- [DT_Resource_Tree_Destroy_Snow_Rare](DT-Resource-Tree-Destroy-Snow-Rare)
+- [DT_Resource_Tree_General](DT-Resource-Tree-General)
+- [DT_Resource_Tree_Gloom](DT-Resource-Tree-Gloom)
+- [DT_Resource_Tree_Hallowed](DT-Resource-Tree-Hallowed)
+- [DT_Resource_Tree_Rare](DT-Resource-Tree-Rare)
+- [DT_Resource_Tree_Sapling_AppleCursed](DT-Resource-Tree-Sapling-AppleCursed)
+- [DT_Resource_Tree_Sapling_AppleTree](DT-Resource-Tree-Sapling-AppleTree)
+- [DT_Resource_Tree_Sapling_Aspen](DT-Resource-Tree-Sapling-Aspen)
+- [DT_Resource_Tree_Sapling_AspenAutum](DT-Resource-Tree-Sapling-AspenAutum)
+- [DT_Resource_Tree_Sapling_Birch](DT-Resource-Tree-Sapling-Birch)
+- [DT_Resource_Tree_Sapling_BirchAutum](DT-Resource-Tree-Sapling-BirchAutum)
+- [DT_Resource_Tree_Sapling_CherryBlossom](DT-Resource-Tree-Sapling-CherryBlossom)
+- [DT_Resource_Tree_Sapling_CherryBlossomWhite](DT-Resource-Tree-Sapling-CherryBlossomWhite)
+- [DT_Resource_Tree_Sapling_Cypress](DT-Resource-Tree-Sapling-Cypress)
+- [DT_Resource_Tree_Sapling_GloomTree](DT-Resource-Tree-Sapling-GloomTree)
+- [DT_Resource_Tree_Sapling_Oak](DT-Resource-Tree-Sapling-Oak)
+- [DT_Resource_Tree_Sapling_Spruce](DT-Resource-Tree-Sapling-Spruce)
+- [DT_Resource_Tree_Sapling_WeepingWillow](DT-Resource-Tree-Sapling-WeepingWillow)
+- [DT_Resource_VampireRuins_Rock_General](DT-Resource-VampireRuins-Rock-General)
+- [DT_Resource_Vein_BloodCrystal_General](DT-Resource-Vein-BloodCrystal-General)
+- [DT_Resource_Vein_Coal_General](DT-Resource-Vein-Coal-General)
+- [DT_Resource_Vein_Copper_Big_General](DT-Resource-Vein-Copper-Big-General)
+- [DT_Resource_Vein_Copper_General](DT-Resource-Vein-Copper-General)
+- [DT_Resource_Vein_Copper_Medium_General](DT-Resource-Vein-Copper-Medium-General)
+- [DT_Resource_Vein_Crystal_General](DT-Resource-Vein-Crystal-General)
+- [DT_Resource_Vein_Emery_General](DT-Resource-Vein-Emery-General)
+- [DT_Resource_Vein_Emery_Rare](DT-Resource-Vein-Emery-Rare)
+- [DT_Resource_Vein_Gem_Destroy_T01](DT-Resource-Vein-Gem-Destroy-T01)
+- [DT_Resource_Vein_Gem_Destroy_T02](DT-Resource-Vein-Gem-Destroy-T02)
+- [DT_Resource_Vein_Gem_Destroy_T03](DT-Resource-Vein-Gem-Destroy-T03)
+- [DT_Resource_Vein_GhostCrystal_Banshee](DT-Resource-Vein-GhostCrystal-Banshee)
+- [DT_Resource_Vein_GhostCrystal_General](DT-Resource-Vein-GhostCrystal-General)
+- [DT_Resource_Vein_Iron_Big_GolemCave](DT-Resource-Vein-Iron-Big-GolemCave)
+- [DT_Resource_Vein_Iron_Big_Rare](DT-Resource-Vein-Iron-Big-Rare)
+- [DT_Resource_Vein_Iron_Big](DT-Resource-Vein-Iron-Big)
+- [DT_Resource_Vein_Iron_General](DT-Resource-Vein-Iron-General)
+- [DT_Resource_Vein_Iron_GolemCave](DT-Resource-Vein-Iron-GolemCave)
+- [DT_Resource_Vein_Iron_Medium](DT-Resource-Vein-Iron-Medium)
+- [DT_Resource_Vein_Iron_Rare](DT-Resource-Vein-Iron-Rare)
+- [DT_Resource_Vein_Mech_General](DT-Resource-Vein-Mech-General)
+- [DT_Resource_Vein_Mech_Rare](DT-Resource-Vein-Mech-Rare)
+- [DT_Resource_Vein_Quartz_General](DT-Resource-Vein-Quartz-General)
+- [DT_Resource_Vein_Rock_Big](DT-Resource-Vein-Rock-Big)
+- [DT_Resource_Vein_Rock_Clay](DT-Resource-Vein-Rock-Clay)
+- [DT_Resource_Vein_Rock_General](DT-Resource-Vein-Rock-General)
+- [DT_Resource_Vein_Rock_Medium](DT-Resource-Vein-Rock-Medium)
+- [DT_Resource_Vein_Rock_Rare](DT-Resource-Vein-Rock-Rare)
+- [DT_Resource_Vein_Silver_Gem_T03](DT-Resource-Vein-Silver-Gem-T03)
+- [DT_Resource_Vein_Silver_General](DT-Resource-Vein-Silver-General)
+- [DT_Resource_Vein_Sulfur_Big](DT-Resource-Vein-Sulfur-Big)
+- [DT_Resource_Vein_Sulfur_General](DT-Resource-Vein-Sulfur-General)
+- [DT_Resource_Vein_Sulfur_Medium](DT-Resource-Vein-Sulfur-Medium)
+- [DT_Shared_Breakable_General_T01](DT-Shared-Breakable-General-T01)
+- [DT_Shared_Breakable_General_T02_GloomrotFactory](DT-Shared-Breakable-General-T02-GloomrotFactory)
+- [DT_Shared_Breakable_General_T02_GloomrotSludgePool](DT-Shared-Breakable-General-T02-GloomrotSludgePool)
+- [DT_Shared_Breakable_General_T02_GloomrotSouth](DT-Shared-Breakable-General-T02-GloomrotSouth)
+- [DT_Shared_Breakable_General_T02](DT-Shared-Breakable-General-T02)
+- [DT_Shared_Breakable_General_T03_GloomrotNorth_Lab](DT-Shared-Breakable-General-T03-GloomrotNorth-Lab)
+- [DT_Shared_Breakable_General_T03_GloomrotNorth](DT-Shared-Breakable-General-T03-GloomrotNorth)
+- [DT_Shared_Breakable_General_T03_StrongBlade_Carver](DT-Shared-Breakable-General-T03-StrongBlade-Carver)
+- [DT_Shared_Breakable_General_T03_StrongBlade_Disembark](DT-Shared-Breakable-General-T03-StrongBlade-Disembark)
+- [DT_Shared_Breakable_General_T03_StrongBlade](DT-Shared-Breakable-General-T03-StrongBlade)
+- [DT_Shared_Breakable_General_T03](DT-Shared-Breakable-General-T03)
+- [DT_Shared_Components_Blacksmith_Mid_T01](DT-Shared-Components-Blacksmith-Mid-T01)
+- [DT_Shared_Components_Blacksmith_Mid_T02](DT-Shared-Components-Blacksmith-Mid-T02)
+- [DT_Shared_Components_Blacksmith_Mid_T03](DT-Shared-Components-Blacksmith-Mid-T03)
+- [DT_Shared_Components_Blacksmith_Mid_T04](DT-Shared-Components-Blacksmith-Mid-T04)
+- [DT_Shared_Components_Magic_Mid_T01](DT-Shared-Components-Magic-Mid-T01)
+- [DT_Shared_Components_Magic_Mid_T02](DT-Shared-Components-Magic-Mid-T02)
+- [DT_Shared_Components_Magic_Mid_T03](DT-Shared-Components-Magic-Mid-T03)
+- [DT_Shared_Components_Magic_Mid_T04](DT-Shared-Components-Magic-Mid-T04)
+- [DT_Shared_Components_Tailoring_Mid_T01](DT-Shared-Components-Tailoring-Mid-T01)
+- [DT_Shared_Components_Tailoring_Mid_T02](DT-Shared-Components-Tailoring-Mid-T02)
+- [DT_Shared_Components_Tailoring_Mid_T03](DT-Shared-Components-Tailoring-Mid-T03)
+- [DT_Shared_Components_Tailoring_Mid_T04](DT-Shared-Components-Tailoring-Mid-T04)
+- [DT_Shared_Consume_GlassPotion_01](DT-Shared-Consume-GlassPotion-01)
+- [DT_Shared_Consume_WaterSkin_01](DT-Shared-Consume-WaterSkin-01)
+- [DT_Shared_Jewel_2x_Guaranteed](DT-Shared-Jewel-2x-Guaranteed)
+- [DT_Shared_Jewel_2x_High](DT-Shared-Jewel-2x-High)
+- [DT_Shared_Jewel_Storage_1x_Low](DT-Shared-Jewel-Storage-1x-Low)
+- [DT_Shared_Jewel_Unit_1x_Low](DT-Shared-Jewel-Unit-1x-Low)
+- [DT_Shared_Jewel_VBlood_ShardBoss](DT-Shared-Jewel-VBlood-ShardBoss)
+- [DT_Shared_Jewel_VBlood_Standard](DT-Shared-Jewel-VBlood-Standard)
+- [DT_Shared_Legendary_Blood_Stash](DT-Shared-Legendary-Blood-Stash)
+- [DT_Shared_Legendary_Treasure_T02](DT-Shared-Legendary-Treasure-T02)
+- [DT_Shared_Legendary_Treasure_T03](DT-Shared-Legendary-Treasure-T03)
+- [DT_Shared_Legendary_Treasure_T04](DT-Shared-Legendary-Treasure-T04)
+- [DT_Shared_Legendary_Units_EndGame_High](DT-Shared-Legendary-Units-EndGame-High)
+- [DT_Shared_Legendary_Units_EndGame_Low](DT-Shared-Legendary-Units-EndGame-Low)
+- [DT_Shared_Legendary_Units_EndGame_Unique_Low](DT-Shared-Legendary-Units-EndGame-Unique-Low)
+- [DT_Shared_Legendary_Units_MidGame](DT-Shared-Legendary-Units-MidGame)
+- [DT_Shared_Legendary_VBlood_GateBoss_Major](DT-Shared-Legendary-VBlood-GateBoss-Major)
+- [DT_Shared_Legendary_VBlood_GateBoss_Minor](DT-Shared-Legendary-VBlood-GateBoss-Minor)
+- [DT_Shared_Legendary_VBlood_GateBoss_Primal](DT-Shared-Legendary-VBlood-GateBoss-Primal)
+- [DT_Shared_Legendary_VBlood_T02](DT-Shared-Legendary-VBlood-T02)
+- [DT_Shared_Legendary_VBlood_T03](DT-Shared-Legendary-VBlood-T03)
+- [DT_Shared_Legendary_VBlood_T04](DT-Shared-Legendary-VBlood-T04)
+- [DT_Shared_Legendary_VBlood_T05_EndGame](DT-Shared-Legendary-VBlood-T05-EndGame)
+- [DT_Shared_Legendary_VBlood_T06_ShardBoss](DT-Shared-Legendary-VBlood-T06-ShardBoss)
+- [DT_Shared_Tech_Reseach01_Low](DT-Shared-Tech-Reseach01-Low)
+- [DT_Shared_Tech_Reseach02_Low](DT-Shared-Tech-Reseach02-Low)
+- [DT_Shared_Tech_Reseach02_Mid](DT-Shared-Tech-Reseach02-Mid)
+- [DT_Shared_Tech_Reseach03_Low](DT-Shared-Tech-Reseach03-Low)
+- [DT_Shared_Tech_Reseach03_Mid](DT-Shared-Tech-Reseach03-Mid)
+- [DT_Shared_Treasure_Carriage_T01_Bandit](DT-Shared-Treasure-Carriage-T01-Bandit)
+- [DT_Shared_Treasure_Carriage_T02_Militia](DT-Shared-Treasure-Carriage-T02-Militia)
+- [DT_Shared_Treasure_Carriage_T03_Church](DT-Shared-Treasure-Carriage-T03-Church)
+- [DT_Shared_Treasure_Carriage_T03_StrongBlade](DT-Shared-Treasure-Carriage-T03-StrongBlade)
+- [DT_Shared_Treasure_Regular_T01](DT-Shared-Treasure-Regular-T01)
+- [DT_Shared_Treasure_Regular_T02_GloomrotSouth](DT-Shared-Treasure-Regular-T02-GloomrotSouth)
+- [DT_Shared_Treasure_Regular_T02_Noctem](DT-Shared-Treasure-Regular-T02-Noctem)
+- [DT_Shared_Treasure_Regular_T02](DT-Shared-Treasure-Regular-T02)
+- [DT_Shared_Treasure_Regular_T03_GloomrotNorth](DT-Shared-Treasure-Regular-T03-GloomrotNorth)
+- [DT_Shared_Treasure_Regular_T03_Silverlight](DT-Shared-Treasure-Regular-T03-Silverlight)
+- [DT_Shared_Treasure_Regular_T03_StrongBlade](DT-Shared-Treasure-Regular-T03-StrongBlade)
+- [DT_Shared_Treasure_Regular_T03](DT-Shared-Treasure-Regular-T03)
+- [DT_Shared_Treasure_Regular_T04](DT-Shared-Treasure-Regular-T04)
+- [DT_Shared_Unit_Cursed_Ghost_Rank01](DT-Shared-Unit-Cursed-Ghost-Rank01)
+- [DT_Shared_Unit_Cursed_Ghost_Rank02](DT-Shared-Unit-Cursed-Ghost-Rank02)
+- [DT_Shared_Unit_Harpy_Rank02](DT-Shared-Unit-Harpy-Rank02)
+- [DT_Shared_Unit_Human_Elite_T07_StrongBlade](DT-Shared-Unit-Human-Elite-T07-StrongBlade)
+- [DT_Shared_Unit_Human_Elite_T07](DT-Shared-Unit-Human-Elite-T07)
+- [DT_Shared_Unit_Human_Gloomrot_Villager](DT-Shared-Unit-Human-Gloomrot-Villager)
+- [DT_Shared_Unit_Human_Normal_T01](DT-Shared-Unit-Human-Normal-T01)
+- [DT_Shared_Unit_Human_Normal_T02](DT-Shared-Unit-Human-Normal-T02)
+- [DT_Shared_Unit_Human_Normal_T03](DT-Shared-Unit-Human-Normal-T03)
+- [DT_Shared_Unit_Human_Normal_T05_GloomRot](DT-Shared-Unit-Human-Normal-T05-GloomRot)
+- [DT_Shared_Unit_Human_Normal_T05](DT-Shared-Unit-Human-Normal-T05)
+- [DT_Shared_Unit_Human_Normal_T07_StrongBlade](DT-Shared-Unit-Human-Normal-T07-StrongBlade)
+- [DT_Shared_Unit_Human_Normal_T07](DT-Shared-Unit-Human-Normal-T07)
+- [DT_Shared_Unit_Human_Town_Villager](DT-Shared-Unit-Human-Town-Villager)
+- [DT_Shared_Unit_Human_Trash_T01](DT-Shared-Unit-Human-Trash-T01)
+- [DT_Shared_Unit_Human_Trash_T02](DT-Shared-Unit-Human-Trash-T02)
+- [DT_Shared_Unit_Human_Trash_T07_StrongBlade](DT-Shared-Unit-Human-Trash-T07-StrongBlade)
+- [DT_Shared_Unit_Human_Trash_T07](DT-Shared-Unit-Human-Trash-T07)
+- [DT_Shared_Unit_Legion_Normal_T01](DT-Shared-Unit-Legion-Normal-T01)
+- [DT_Shared_Unit_Legion_Normal_T02](DT-Shared-Unit-Legion-Normal-T02)
+- [DT_Shared_Unit_Legion_Trash_T01](DT-Shared-Unit-Legion-Trash-T01)
+- [DT_Shared_Unit_Legion_Trash_T02](DT-Shared-Unit-Legion-Trash-T02)
+- [DT_Shared_Unit_Legion_WarEvent_Gate_Major](DT-Shared-Unit-Legion-WarEvent-Gate-Major)
+- [DT_Shared_Unit_Legion_WarEvent_Gate_Minor](DT-Shared-Unit-Legion-WarEvent-Gate-Minor)
+- [DT_Shared_Unit_Legion_WarEvent_Gate_Primal](DT-Shared-Unit-Legion-WarEvent-Gate-Primal)
+- [DT_Shared_Unit_Legion_WarEvent_Portal_Major](DT-Shared-Unit-Legion-WarEvent-Portal-Major)
+- [DT_Shared_Unit_Legion_WarEvent_Portal_Minor](DT-Shared-Unit-Legion-WarEvent-Portal-Minor)
+- [DT_Shared_Unit_Legion_WarEvent_Portal_Primal](DT-Shared-Unit-Legion-WarEvent-Portal-Primal)
+- [DT_Shared_Unit_StrongBlade_Workers_T01](DT-Shared-Unit-StrongBlade-Workers-T01)
+- [DT_Shared_Unit_VBlood_T01_Early](DT-Shared-Unit-VBlood-T01-Early)
+- [DT_Shared_Unit_VBlood_T01_Normal](DT-Shared-Unit-VBlood-T01-Normal)
+- [DT_Shared_Unit_VBlood_T02_Early](DT-Shared-Unit-VBlood-T02-Early)
+- [DT_Shared_Unit_VBlood_T02_Normal](DT-Shared-Unit-VBlood-T02-Normal)
+- [DT_Shared_Unit_VBlood_T03_Normal](DT-Shared-Unit-VBlood-T03-Normal)
+- [DT_Shared_Unit_VBlood_T04_Normal](DT-Shared-Unit-VBlood-T04-Normal)
+- [DT_Shared_Unit_VBlood_T05_EndGame](DT-Shared-Unit-VBlood-T05-EndGame)
+- [DT_Shared_Unit_VBlood_T06_ShardBoss](DT-Shared-Unit-VBlood-T06-ShardBoss)
+- [DT_Storage_T01_AnimalCamp](DT-Storage-T01-AnimalCamp)
+- [DT_Storage_T01_BanditFort](DT-Storage-T01-BanditFort)
+- [DT_Storage_T01_Blacksmith](DT-Storage-T01-Blacksmith)
+- [DT_Storage_T01_Bookshelf](DT-Storage-T01-Bookshelf)
+- [DT_Storage_T01_CopperMine](DT-Storage-T01-CopperMine)
+- [DT_Storage_T01_General_Magic](DT-Storage-T01-General-Magic)
+- [DT_Storage_T01_General_Shared](DT-Storage-T01-General-Shared)
+- [DT_Storage_T01_General](DT-Storage-T01-General)
+- [DT_Storage_T01_LumberjackCamp](DT-Storage-T01-LumberjackCamp)
+- [DT_Storage_T01_SulfurQuarry](DT-Storage-T01-SulfurQuarry)
+- [DT_Storage_T01_Tailor](DT-Storage-T01-Tailor)
+- [DT_Storage_T02_Blacksmith](DT-Storage-T02-Blacksmith)
+- [DT_Storage_T02_Bookshelf](DT-Storage-T02-Bookshelf)
+- [DT_Storage_T02_ChurchOfTheDamned](DT-Storage-T02-ChurchOfTheDamned)
+- [DT_Storage_T02_Farms](DT-Storage-T02-Farms)
+- [DT_Storage_T02_General_GloomrotFactory](DT-Storage-T02-General-GloomrotFactory)
+- [DT_Storage_T02_General_GloomrotSouth](DT-Storage-T02-General-GloomrotSouth)
+- [DT_Storage_T02_General_Shared](DT-Storage-T02-General-Shared)
+- [DT_Storage_T02_General](DT-Storage-T02-General)
+- [DT_Storage_T02_IronMine](DT-Storage-T02-IronMine)
+- [DT_Storage_T02_Lumbermill](DT-Storage-T02-Lumbermill)
+- [DT_Storage_T02_Magic](DT-Storage-T02-Magic)
+- [DT_Storage_T02_MilitiaFort](DT-Storage-T02-MilitiaFort)
+- [DT_Storage_T02_Noctem](DT-Storage-T02-Noctem)
+- [DT_Storage_T02_QuartzQuarry](DT-Storage-T02-QuartzQuarry)
+- [DT_Storage_T02_Village_Fish](DT-Storage-T02-Village-Fish)
+- [DT_Storage_T03_Bookshelf_Cursed](DT-Storage-T03-Bookshelf-Cursed)
+- [DT_Storage_T03_Bookshelf](DT-Storage-T03-Bookshelf)
+- [DT_Storage_T03_General_Church](DT-Storage-T03-General-Church)
+- [DT_Storage_T03_General_Cursed](DT-Storage-T03-General-Cursed)
+- [DT_Storage_T03_General_GloomrotNorth_Lab](DT-Storage-T03-General-GloomrotNorth-Lab)
+- [DT_Storage_T03_General_GloomrotNorth](DT-Storage-T03-General-GloomrotNorth)
+- [DT_Storage_T03_General_RoyalSquare](DT-Storage-T03-General-RoyalSquare)
+- [DT_Storage_T03_General_RoyalSquareOutside](DT-Storage-T03-General-RoyalSquareOutside)
+- [DT_Storage_T03_General_SilverMine](DT-Storage-T03-General-SilverMine)
+- [DT_Storage_T03_General_StrongBlade_Alchemy](DT-Storage-T03-General-StrongBlade-Alchemy)
+- [DT_Storage_T03_General_StrongBlade_Bastion](DT-Storage-T03-General-StrongBlade-Bastion)
+- [DT_Storage_T03_General_StrongBlade_Carver](DT-Storage-T03-General-StrongBlade-Carver)
+- [DT_Storage_T03_General_StrongBlade_Disembark](DT-Storage-T03-General-StrongBlade-Disembark)
+- [DT_Storage_T03_General_StrongBlade](DT-Storage-T03-General-StrongBlade)
+- [DT_Storage_T03_General](DT-Storage-T03-General)
+- [DT_Storage_T03_GrapeStomperBarrel](DT-Storage-T03-GrapeStomperBarrel)
+- [DT_Storage_T03_SludgePools](DT-Storage-T03-SludgePools)
+- [DT_Storage_T04_Bookshelf](DT-Storage-T04-Bookshelf)
+- [DT_Storage_T04_General](DT-Storage-T04-General)
+- [DT_Treasure_T01_General_A](DT-Treasure-T01-General-A)
+- [DT_Treasure_T01_General_B](DT-Treasure-T01-General-B)
+- [DT_Treasure_T01_General_Blacksmith](DT-Treasure-T01-General-Blacksmith)
+- [DT_Treasure_T01_General_Magic](DT-Treasure-T01-General-Magic)
+- [DT_Treasure_T01_General_Tailoring](DT-Treasure-T01-General-Tailoring)
+- [DT_Treasure_T02_Bookshelf](DT-Treasure-T02-Bookshelf)
+- [DT_Treasure_T02_General_Blacksmith](DT-Treasure-T02-General-Blacksmith)
+- [DT_Treasure_T02_General_ChurchOfTheDamned](DT-Treasure-T02-General-ChurchOfTheDamned)
+- [DT_Treasure_T02_General_Farms](DT-Treasure-T02-General-Farms)
+- [DT_Treasure_T02_General_GloomrotFactory](DT-Treasure-T02-General-GloomrotFactory)
+- [DT_Treasure_T02_General_GloomrotSouth](DT-Treasure-T02-General-GloomrotSouth)
+- [DT_Treasure_T02_General_Magic](DT-Treasure-T02-General-Magic)
+- [DT_Treasure_T02_General_MilitiaFort](DT-Treasure-T02-General-MilitiaFort)
+- [DT_Treasure_T02_General_Noctem](DT-Treasure-T02-General-Noctem)
+- [DT_Treasure_T02_General_Tailoring](DT-Treasure-T02-General-Tailoring)
+- [DT_Treasure_T02_General](DT-Treasure-T02-General)
+- [DT_Treasure_T02_IronMines](DT-Treasure-T02-IronMines)
+- [DT_Treasure_T03_General_Blacksmith](DT-Treasure-T03-General-Blacksmith)
+- [DT_Treasure_T03_General_Cursed](DT-Treasure-T03-General-Cursed)
+- [DT_Treasure_T03_General_GloomrotNorth](DT-Treasure-T03-General-GloomrotNorth)
+- [DT_Treasure_T03_General_Magic](DT-Treasure-T03-General-Magic)
+- [DT_Treasure_T03_General_RoyalSquare](DT-Treasure-T03-General-RoyalSquare)
+- [DT_Treasure_T03_General_Silverlight](DT-Treasure-T03-General-Silverlight)
+- [DT_Treasure_T03_General_SilverMine](DT-Treasure-T03-General-SilverMine)
+- [DT_Treasure_T03_General_SpiderCavern](DT-Treasure-T03-General-SpiderCavern)
+- [DT_Treasure_T03_General_StrongBlade](DT-Treasure-T03-General-StrongBlade)
+- [DT_Treasure_T03_General_Tailoring](DT-Treasure-T03-General-Tailoring)
+- [DT_Treasure_T03_General](DT-Treasure-T03-General)
+- [DT_Treasure_T04_General_Blacksmith](DT-Treasure-T04-General-Blacksmith)
+- [DT_Treasure_T04_General_Magic](DT-Treasure-T04-General-Magic)
+- [DT_Treasure_T04_General_Tailoring](DT-Treasure-T04-General-Tailoring)
+- [DT_Treasure_T04_General](DT-Treasure-T04-General)
+- [DT_Unit_Corrupted_Bear](DT-Unit-Corrupted-Bear)
+- [DT_Unit_Corrupted_Crow](DT-Unit-Corrupted-Crow)
+- [DT_Unit_Corrupted_Deer](DT-Unit-Corrupted-Deer)
+- [DT_Unit_Corrupted_Wolf](DT-Unit-Corrupted-Wolf)
+- [DT_Unit_Cursed_Bear](DT-Unit-Cursed-Bear)
+- [DT_Unit_Cursed_Creature_Spider_Rank01](DT-Unit-Cursed-Creature-Spider-Rank01)
+- [DT_Unit_Cursed_Creature_Spider_Rank02](DT-Unit-Cursed-Creature-Spider-Rank02)
+- [DT_Unit_Cursed_Creature_Werewolf](DT-Unit-Cursed-Creature-Werewolf)
+- [DT_Unit_Cursed_MonsterToad](DT-Unit-Cursed-MonsterToad)
+- [DT_Unit_Cursed_Mosquito](DT-Unit-Cursed-Mosquito)
+- [DT_Unit_Cursed_Nightlurker](DT-Unit-Cursed-Nightlurker)
+- [DT_Unit_Cursed_ToadSpitter](DT-Unit-Cursed-ToadSpitter)
+- [DT_Unit_Cursed_Witch](DT-Unit-Cursed-Witch)
+- [DT_Unit_Cursed_Wolf](DT-Unit-Cursed-Wolf)
+- [DT_Unit_Cursed_Worm](DT-Unit-Cursed-Worm)
+- [DT_Unit_Demon](DT-Unit-Demon)
+- [DT_Unit_Dunley_Church_Rank01](DT-Unit-Dunley-Church-Rank01)
+- [DT_Unit_Dunley_Church_Rank02](DT-Unit-Dunley-Church-Rank02)
+- [DT_Unit_Dunley_Church_Trash](DT-Unit-Dunley-Church-Trash)
+- [DT_Unit_Dunley_Creature_Cow](DT-Unit-Dunley-Creature-Cow)
+- [DT_Unit_Dunley_Creature_General](DT-Unit-Dunley-Creature-General)
+- [DT_Unit_Dunley_Creature_Pig](DT-Unit-Dunley-Creature-Pig)
+- [DT_Unit_Dunley_Farmers](DT-Unit-Dunley-Farmers)
+- [DT_Unit_Dunley_Militia_Rank01](DT-Unit-Dunley-Militia-Rank01)
+- [DT_Unit_Dunley_Militia_Rank02](DT-Unit-Dunley-Militia-Rank02)
+- [DT_Unit_Dunley_Militia_Rank03](DT-Unit-Dunley-Militia-Rank03)
+- [DT_Unit_Dunley_RockElemental](DT-Unit-Dunley-RockElemental)
+- [DT_Unit_Dunley_Scarecrow_Dummy](DT-Unit-Dunley-Scarecrow-Dummy)
+- [DT_Unit_Dunley_Scarecrow](DT-Unit-Dunley-Scarecrow)
+- [DT_Unit_Dunley_Undead_Normal_Rank01](DT-Unit-Dunley-Undead-Normal-Rank01)
+- [DT_Unit_Dunley_Undead_Normal_Rank02](DT-Unit-Dunley-Undead-Normal-Rank02)
+- [DT_Unit_Dunley_Undead_Trash_Rank01](DT-Unit-Dunley-Undead-Trash-Rank01)
+- [DT_Unit_Dunley_Villagers](DT-Unit-Dunley-Villagers)
+- [DT_Unit_Farbane_Bandit_Normal_Rank01](DT-Unit-Farbane-Bandit-Normal-Rank01)
+- [DT_Unit_Farbane_Bandit_Normal_Rank02](DT-Unit-Farbane-Bandit-Normal-Rank02)
+- [DT_Unit_Farbane_Bandit_WoodCutter](DT-Unit-Farbane-Bandit-WoodCutter)
+- [DT_Unit_Farbane_CopperGolem](DT-Unit-Farbane-CopperGolem)
+- [DT_Unit_Farbane_Creature_Bear](DT-Unit-Farbane-Creature-Bear)
+- [DT_Unit_Farbane_Creature_Deer](DT-Unit-Farbane-Creature-Deer)
+- [DT_Unit_Farbane_Creature_ForestCrow](DT-Unit-Farbane-Creature-ForestCrow)
+- [DT_Unit_Farbane_Creature_ForestSpider](DT-Unit-Farbane-Creature-ForestSpider)
+- [DT_Unit_Farbane_Creature_General](DT-Unit-Farbane-Creature-General)
+- [DT_Unit_Farbane_Creature_GiantRat](DT-Unit-Farbane-Creature-GiantRat)
+- [DT_Unit_Farbane_Creature_GraveyardCrow](DT-Unit-Farbane-Creature-GraveyardCrow)
+- [DT_Unit_Farbane_Creature_Moose](DT-Unit-Farbane-Creature-Moose)
+- [DT_Unit_Farbane_IronGolem](DT-Unit-Farbane-IronGolem)
+- [DT_Unit_Farbane_Mantrap](DT-Unit-Farbane-Mantrap)
+- [DT_Unit_Farbane_Rare_WickedRat](DT-Unit-Farbane-Rare-WickedRat)
+- [DT_Unit_Farbane_SkeletonGolem](DT-Unit-Farbane-SkeletonGolem)
+- [DT_Unit_Farbane_StoneGolem](DT-Unit-Farbane-StoneGolem)
+- [DT_Unit_Farbane_Treant](DT-Unit-Farbane-Treant)
+- [DT_Unit_Farbane_Undead_Normal_Rank01](DT-Unit-Farbane-Undead-Normal-Rank01)
+- [DT_Unit_Farbane_Undead_Normal_Rank02](DT-Unit-Farbane-Undead-Normal-Rank02)
+- [DT_Unit_Farbane_Undead_Trash_Rank01](DT-Unit-Farbane-Undead-Trash-Rank01)
+- [DT_Unit_Farbane_VBlood_Creature_T01](DT-Unit-Farbane-VBlood-Creature-T01)
+- [DT_Unit_Farbane_VBlood_DireBear_T01](DT-Unit-Farbane-VBlood-DireBear-T01)
+- [DT_Unit_Farbane_VBlood_DireRat_T01](DT-Unit-Farbane-VBlood-DireRat-T01)
+- [DT_Unit_Farbane_VBlood_DireWolf_T01](DT-Unit-Farbane-VBlood-DireWolf-T01)
+- [DT_Unit_Fish_Piranha](DT-Unit-Fish-Piranha)
+- [DT_Unit_Gloomrot_Mech_Rank01](DT-Unit-Gloomrot-Mech-Rank01)
+- [DT_Unit_Gloomrot_Mech_Rank02](DT-Unit-Gloomrot-Mech-Rank02)
+- [DT_Unit_Gloomrot_Mech_Rank03](DT-Unit-Gloomrot-Mech-Rank03)
+- [DT_Unit_Gloomrot_Mutant_Bear](DT-Unit-Gloomrot-Mutant-Bear)
+- [DT_Unit_Gloomrot_Mutant_Deer](DT-Unit-Gloomrot-Mutant-Deer)
+- [DT_Unit_Gloomrot_Mutant_Golem_PrisonVariant](DT-Unit-Gloomrot-Mutant-Golem-PrisonVariant)
+- [DT_Unit_Gloomrot_Mutant_Golem](DT-Unit-Gloomrot-Mutant-Golem)
+- [DT_Unit_Gloomrot_Mutant_Moose](DT-Unit-Gloomrot-Mutant-Moose)
+- [DT_Unit_Gloomrot_Mutant_Rat](DT-Unit-Gloomrot-Mutant-Rat)
+- [DT_Unit_Gloomrot_Mutant_Spitter](DT-Unit-Gloomrot-Mutant-Spitter)
+- [DT_Unit_Gloomrot_Mutant_Wolf](DT-Unit-Gloomrot-Mutant-Wolf)
+- [DT_Unit_Gloomrot_Rank01](DT-Unit-Gloomrot-Rank01)
+- [DT_Unit_Gloomrot_Rank02](DT-Unit-Gloomrot-Rank02)
+- [DT_Unit_Gloomrot_Villager](DT-Unit-Gloomrot-Villager)
+- [DT_Unit_Hallowed_Creature_Bear_Arctic](DT-Unit-Hallowed-Creature-Bear-Arctic)
+- [DT_Unit_Hallowed_Creature_Moose_Arctic](DT-Unit-Hallowed-Creature-Moose-Arctic)
+- [DT_Unit_Hallowed_Creature_Wolf_Arctic](DT-Unit-Hallowed-Creature-Wolf-Arctic)
+- [DT_Unit_Necromancer_UnitAndTomb](DT-Unit-Necromancer-UnitAndTomb)
+- [DT_Unit_NetherDemon_Alchemy_T02](DT-Unit-NetherDemon-Alchemy-T02)
+- [DT_Unit_NetherDemon_Knowledge_T01](DT-Unit-NetherDemon-Knowledge-T01)
+- [DT_Unit_NetherDemon_Knowledge_T02](DT-Unit-NetherDemon-Knowledge-T02)
+- [DT_Unit_NetherDemon_Minerals_T01](DT-Unit-NetherDemon-Minerals-T01)
+- [DT_Unit_NetherDemon_Minerals_T02](DT-Unit-NetherDemon-Minerals-T02)
+- [DT_Unit_NetherDemon_Seeds_T01](DT-Unit-NetherDemon-Seeds-T01)
+- [DT_Unit_NetherDemon_Weapon_T01](DT-Unit-NetherDemon-Weapon-T01)
+- [DT_Unit_NetherDemon_Weapon_T02](DT-Unit-NetherDemon-Weapon-T02)
+- [DT_Unit_Noctem_Creature_NoctemCrow](DT-Unit-Noctem-Creature-NoctemCrow)
+- [DT_Unit_Noctem_WItheredVampire](DT-Unit-Noctem-WItheredVampire)
+- [DT_Unit_Relic_Behemoth_Unique](DT-Unit-Relic-Behemoth-Unique)
+- [DT_Unit_Relic_Behemoth](DT-Unit-Relic-Behemoth)
+- [DT_Unit_Relic_Dracula_Unique](DT-Unit-Relic-Dracula-Unique)
+- [DT_Unit_Relic_Manticore_Unique](DT-Unit-Relic-Manticore-Unique)
+- [DT_Unit_Relic_Manticore](DT-Unit-Relic-Manticore)
+- [DT_Unit_Relic_Monster_Unique](DT-Unit-Relic-Monster-Unique)
+- [DT_Unit_Relic_Monster](DT-Unit-Relic-Monster)
+- [DT_Unit_Relic_Morgana_Unique](DT-Unit-Relic-Morgana-Unique)
+- [DT_Unit_Relic_Paladin_Unique](DT-Unit-Relic-Paladin-Unique)
+- [DT_Unit_Relic_Paladin](DT-Unit-Relic-Paladin)
+- [DT_Unit_Silver_Harpy_Rank01](DT-Unit-Silver-Harpy-Rank01)
+- [DT_Unit_Silver_Harpy_Rank02](DT-Unit-Silver-Harpy-Rank02)
+- [DT_Unit_Silver_Town_Rank01](DT-Unit-Silver-Town-Rank01)
+- [DT_Unit_Silver_Town_Rank02](DT-Unit-Silver-Town-Rank02)
+- [DT_Unit_Silver_Town_Rank03](DT-Unit-Silver-Town-Rank03)
+- [DT_Unit_Strongblade_CorruptedTreant](DT-Unit-Strongblade-CorruptedTreant)
+- [DT_Unit_StrongBlade_EmeryElemental](DT-Unit-StrongBlade-EmeryElemental)
+- [DT_Unit_StrongBlade_EmeryGolem](DT-Unit-StrongBlade-EmeryGolem)
+- [DT_Unit_Strongblade_GoldGolem](DT-Unit-Strongblade-GoldGolem)
+- [DT_Unit_StrongBlade_Mantrap_XL](DT-Unit-StrongBlade-Mantrap-XL)
+- [DT_Unit_StrongBlade_Mantrap](DT-Unit-StrongBlade-Mantrap)
+- [DT_Unit_StrongBlade_Rank01](DT-Unit-StrongBlade-Rank01)
+- [DT_Unit_StrongBlade_Rank02](DT-Unit-StrongBlade-Rank02)
+- [DT_Unit_StrongBlade_Rank03](DT-Unit-StrongBlade-Rank03)
+- [DT_Unit_Undead_Banshee](DT-Unit-Undead-Banshee)
+- [DT_Unit_Undead_TombSummon_Banshee](DT-Unit-Undead-TombSummon-Banshee)
+- [DT_Unit_Undead_TombSummon_Ghoul](DT-Unit-Undead-TombSummon-Ghoul)
+- [DT_Unit_Undead_TombSummon_Necromancer](DT-Unit-Undead-TombSummon-Necromancer)
+- [DT_Unit_Undead_TombSummon_Skeleton](DT-Unit-Undead-TombSummon-Skeleton)
+- [DT_Unit_VBlood_BishopOfDunley_MagicSource](DT-Unit-VBlood-BishopOfDunley-MagicSource)
+- [DT_Unit_VBlood_Bomber_Weapon](DT-Unit-VBlood-Bomber-Weapon)
+- [DT_Unit_VBlood_Geomancer_MagicSource](DT-Unit-VBlood-Geomancer-MagicSource)
+- [DT_Unit_VBlood_Infiltrator_Armor](DT-Unit-VBlood-Infiltrator-Armor)
+- [DT_Unit_VBlood_Jade_Weapon](DT-Unit-VBlood-Jade-Weapon)
+- [DT_Unit_VBlood_LightArrow_Weapon](DT-Unit-VBlood-LightArrow-Weapon)
+- [DT_Unit_VBlood_MilitiaLeader_Armor](DT-Unit-VBlood-MilitiaLeader-Armor)
+- [DT_Unit_VBlood_Priest_MagicSource](DT-Unit-VBlood-Priest-MagicSource)
+- [DT_Unit_VBlood_Purifier_Armor](DT-Unit-VBlood-Purifier-Armor)
+- [DT_Unit_VBlood_Stalker_Armor](DT-Unit-VBlood-Stalker-Armor)
+- [DT_Unit_VBlood_VampireHunter_Headgear](DT-Unit-VBlood-VampireHunter-Headgear)
+- [DT_Unit_VerminNest_Spiderling](DT-Unit-VerminNest-Spiderling)
