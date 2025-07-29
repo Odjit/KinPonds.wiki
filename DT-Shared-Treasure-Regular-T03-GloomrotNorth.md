@@ -1,4 +1,4 @@
-# DT_Shared_Treasure_Regular_T03_GloomrotNorth
+# DT_Shared_Treasure_Regular_T03_GloomrotNorth (1871239961)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

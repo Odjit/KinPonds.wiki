@@ -1,4 +1,4 @@
-# DT_Unit_Farbane_Bandit_Normal_Rank02
+# DT_Unit_Farbane_Bandit_Normal_Rank02 (1067194618)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

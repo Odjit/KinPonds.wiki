@@ -1,4 +1,4 @@
-# DT_Unit_Farbane_Creature_GiantRat
+# DT_Unit_Farbane_Creature_GiantRat (-217442927)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

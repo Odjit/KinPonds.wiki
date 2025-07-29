@@ -1,4 +1,4 @@
-# DT_Unit_Silver_Town_Rank02
+# DT_Unit_Silver_Town_Rank02 (373677249)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

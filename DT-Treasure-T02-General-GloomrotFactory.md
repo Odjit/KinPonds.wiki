@@ -1,4 +1,4 @@
-# DT_Treasure_T02_General_GloomrotFactory
+# DT_Treasure_T02_General_GloomrotFactory (449906310)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

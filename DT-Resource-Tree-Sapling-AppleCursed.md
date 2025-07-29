@@ -1,4 +1,4 @@
-# DT_Resource_Tree_Sapling_AppleCursed
+# DT_Resource_Tree_Sapling_AppleCursed (-1045049099)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

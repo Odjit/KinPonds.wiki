@@ -1,4 +1,4 @@
-# DT_Treasure_T03_General_StrongBlade
+# DT_Treasure_T03_General_StrongBlade (1421307326)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

@@ -1,4 +1,4 @@
-# DT_Breakables_T01_General_CopperQuarry
+# DT_Breakables_T01_General_CopperQuarry (1192665766)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

@@ -1,4 +1,4 @@
-# DT_Shared_Jewel_2x_High
+# DT_Shared_Jewel_2x_High (966772263)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

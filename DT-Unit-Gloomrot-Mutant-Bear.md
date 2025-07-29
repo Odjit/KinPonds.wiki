@@ -1,4 +1,4 @@
-# DT_Unit_Gloomrot_Mutant_Bear
+# DT_Unit_Gloomrot_Mutant_Bear (78942656)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

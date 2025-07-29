@@ -1,4 +1,4 @@
-# DT_Unit_VBlood_MilitiaLeader_Armor
+# DT_Unit_VBlood_MilitiaLeader_Armor (-546249947)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

@@ -1,4 +1,4 @@
-# DT_Unit_Cursed_Nightlurker
+# DT_Unit_Cursed_Nightlurker (-1849214024)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

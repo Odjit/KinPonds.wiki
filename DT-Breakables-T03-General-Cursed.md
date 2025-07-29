@@ -1,4 +1,4 @@
-# DT_Breakables_T03_General_Cursed
+# DT_Breakables_T03_General_Cursed (-1982909202)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

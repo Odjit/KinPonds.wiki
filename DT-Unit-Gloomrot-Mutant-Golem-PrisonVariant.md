@@ -1,4 +1,4 @@
-# DT_Unit_Gloomrot_Mutant_Golem_PrisonVariant
+# DT_Unit_Gloomrot_Mutant_Golem_PrisonVariant (-916730493)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

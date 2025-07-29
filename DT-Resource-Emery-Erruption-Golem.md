@@ -1,4 +1,4 @@
-# DT_Resource_Emery_Erruption_Golem
+# DT_Resource_Emery_Erruption_Golem (1612752582)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

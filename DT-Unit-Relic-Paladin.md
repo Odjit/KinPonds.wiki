@@ -1,4 +1,4 @@
-# DT_Unit_Relic_Paladin
+# DT_Unit_Relic_Paladin (1167843091)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

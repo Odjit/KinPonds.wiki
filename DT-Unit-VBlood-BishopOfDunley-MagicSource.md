@@ -1,4 +1,4 @@
-# DT_Unit_VBlood_BishopOfDunley_MagicSource
+# DT_Unit_VBlood_BishopOfDunley_MagicSource (402308651)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

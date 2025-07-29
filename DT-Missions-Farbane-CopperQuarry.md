@@ -1,4 +1,4 @@
-# DT_Missions_Farbane_CopperQuarry
+# DT_Missions_Farbane_CopperQuarry (-1216104638)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

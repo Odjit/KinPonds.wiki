@@ -1,4 +1,4 @@
-# DT_Unit_Farbane_Rare_WickedRat
+# DT_Unit_Farbane_Rare_WickedRat (-1772066863)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

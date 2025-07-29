@@ -1,4 +1,4 @@
-# DT_Missions_Gloomrot_Mine
+# DT_Missions_Gloomrot_Mine (883784375)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

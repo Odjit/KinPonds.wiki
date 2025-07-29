@@ -1,4 +1,4 @@
-# DT_Unit_NetherDemon_Weapon_T02
+# DT_Unit_NetherDemon_Weapon_T02 (-410818462)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

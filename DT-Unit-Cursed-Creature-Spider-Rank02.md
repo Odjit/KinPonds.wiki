@@ -1,4 +1,4 @@
-# DT_Unit_Cursed_Creature_Spider_Rank02
+# DT_Unit_Cursed_Creature_Spider_Rank02 (498560037)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

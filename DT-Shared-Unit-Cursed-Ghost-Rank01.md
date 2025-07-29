@@ -1,4 +1,4 @@
-# DT_Shared_Unit_Cursed_Ghost_Rank01
+# DT_Shared_Unit_Cursed_Ghost_Rank01 (-808592560)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

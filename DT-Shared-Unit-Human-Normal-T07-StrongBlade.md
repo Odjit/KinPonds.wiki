@@ -1,4 +1,4 @@
-# DT_Shared_Unit_Human_Normal_T07_StrongBlade
+# DT_Shared_Unit_Human_Normal_T07_StrongBlade (-1007389304)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

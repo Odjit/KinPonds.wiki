@@ -1,4 +1,4 @@
-# DT_Unit_Hallowed_Creature_Bear_Arctic
+# DT_Unit_Hallowed_Creature_Bear_Arctic (-1324178436)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

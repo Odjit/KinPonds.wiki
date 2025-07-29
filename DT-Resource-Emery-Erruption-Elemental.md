@@ -1,4 +1,4 @@
-# DT_Resource_Emery_Erruption_Elemental
+# DT_Resource_Emery_Erruption_Elemental (52984146)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

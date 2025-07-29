@@ -1,4 +1,4 @@
-# DT_Unit_Farbane_Creature_Bear
+# DT_Unit_Farbane_Creature_Bear (113668998)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

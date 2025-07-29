@@ -1,4 +1,4 @@
-# DT_Resource_VampireRuins_Rock_General
+# DT_Resource_VampireRuins_Rock_General (1942260993)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

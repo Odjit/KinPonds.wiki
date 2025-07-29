@@ -1,4 +1,4 @@
-# DT_Resource_Vein_Rock_Clay
+# DT_Resource_Vein_Rock_Clay (-1677475093)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

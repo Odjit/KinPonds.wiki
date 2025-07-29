@@ -1,4 +1,4 @@
-# DT_Resource_Vein_GhostCrystal_Banshee
+# DT_Resource_Vein_GhostCrystal_Banshee (-1956128016)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

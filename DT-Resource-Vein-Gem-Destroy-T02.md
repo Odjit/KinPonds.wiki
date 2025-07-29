@@ -1,4 +1,4 @@
-# DT_Resource_Vein_Gem_Destroy_T02
+# DT_Resource_Vein_Gem_Destroy_T02 (-10059465)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

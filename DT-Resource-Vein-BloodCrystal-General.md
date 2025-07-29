@@ -1,4 +1,4 @@
-# DT_Resource_Vein_BloodCrystal_General
+# DT_Resource_Vein_BloodCrystal_General (-1978587614)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

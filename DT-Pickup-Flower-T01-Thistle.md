@@ -1,4 +1,4 @@
-# DT_Pickup_Flower_T01_Thistle
+# DT_Pickup_Flower_T01_Thistle (323728400)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

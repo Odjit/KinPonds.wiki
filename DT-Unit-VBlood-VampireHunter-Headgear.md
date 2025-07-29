@@ -1,4 +1,4 @@
-# DT_Unit_VBlood_VampireHunter_Headgear
+# DT_Unit_VBlood_VampireHunter_Headgear (843971231)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

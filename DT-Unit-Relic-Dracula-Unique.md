@@ -1,4 +1,4 @@
-# DT_Unit_Relic_Dracula_Unique
+# DT_Unit_Relic_Dracula_Unique (-191917509)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

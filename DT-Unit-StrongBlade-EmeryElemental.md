@@ -1,4 +1,4 @@
-# DT_Unit_StrongBlade_EmeryElemental
+# DT_Unit_StrongBlade_EmeryElemental (-887571934)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

@@ -1,4 +1,4 @@
-# DT_Resource_Vein_Copper_Medium_General
+# DT_Resource_Vein_Copper_Medium_General (-1830475076)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

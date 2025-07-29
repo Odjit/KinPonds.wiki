@@ -1,4 +1,4 @@
-# DT_Pickup_Flower_T01_BloodRose
+# DT_Pickup_Flower_T01_BloodRose (712016759)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

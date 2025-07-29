@@ -1,4 +1,4 @@
-# DT_Pickup_Flower_Castle_T01_Cotton
+# DT_Pickup_Flower_Castle_T01_Cotton (238040940)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

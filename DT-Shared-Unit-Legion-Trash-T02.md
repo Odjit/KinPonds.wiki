@@ -1,4 +1,4 @@
-# DT_Shared_Unit_Legion_Trash_T02
+# DT_Shared_Unit_Legion_Trash_T02 (307475012)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

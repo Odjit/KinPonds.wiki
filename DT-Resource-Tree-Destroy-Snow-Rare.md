@@ -1,4 +1,4 @@
-# DT_Resource_Tree_Destroy_Snow_Rare
+# DT_Resource_Tree_Destroy_Snow_Rare (2000652983)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

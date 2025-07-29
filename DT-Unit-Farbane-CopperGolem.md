@@ -1,4 +1,4 @@
-# DT_Unit_Farbane_CopperGolem
+# DT_Unit_Farbane_CopperGolem (-1386605226)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

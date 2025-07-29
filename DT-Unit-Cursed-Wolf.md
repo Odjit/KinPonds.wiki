@@ -1,4 +1,4 @@
-# DT_Unit_Cursed_Wolf
+# DT_Unit_Cursed_Wolf (835924128)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

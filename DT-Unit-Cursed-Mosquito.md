@@ -1,4 +1,4 @@
-# DT_Unit_Cursed_Mosquito
+# DT_Unit_Cursed_Mosquito (-993326673)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

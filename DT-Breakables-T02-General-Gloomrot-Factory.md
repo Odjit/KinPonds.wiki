@@ -1,4 +1,4 @@
-# DT_Breakables_T02_General_Gloomrot_Factory
+# DT_Breakables_T02_General_Gloomrot_Factory (195346670)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

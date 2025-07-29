@@ -1,4 +1,4 @@
-# DT_Resource_Vein_GhostCrystal_General
+# DT_Resource_Vein_GhostCrystal_General (1133802461)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

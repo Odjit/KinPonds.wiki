@@ -1,4 +1,4 @@
-# DT_Unit_Relic_Monster_Unique
+# DT_Unit_Relic_Monster_Unique (492631484)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

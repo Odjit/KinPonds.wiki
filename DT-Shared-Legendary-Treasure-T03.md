@@ -1,4 +1,4 @@
-# DT_Shared_Legendary_Treasure_T03
+# DT_Shared_Legendary_Treasure_T03 (1274124802)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

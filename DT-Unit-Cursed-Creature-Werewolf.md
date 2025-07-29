@@ -1,4 +1,4 @@
-# DT_Unit_Cursed_Creature_Werewolf
+# DT_Unit_Cursed_Creature_Werewolf (-728620058)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

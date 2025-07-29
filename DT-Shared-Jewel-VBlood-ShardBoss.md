@@ -1,4 +1,4 @@
-# DT_Shared_Jewel_VBlood_ShardBoss
+# DT_Shared_Jewel_VBlood_ShardBoss (-2051981395)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

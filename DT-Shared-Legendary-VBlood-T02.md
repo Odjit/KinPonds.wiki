@@ -1,4 +1,4 @@
-# DT_Shared_Legendary_VBlood_T02
+# DT_Shared_Legendary_VBlood_T02 (-608004540)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

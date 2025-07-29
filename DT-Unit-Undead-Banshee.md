@@ -1,4 +1,4 @@
-# DT_Unit_Undead_Banshee
+# DT_Unit_Undead_Banshee (194466860)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

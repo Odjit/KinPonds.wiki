@@ -1,4 +1,4 @@
-# DT_Shared_Components_Blacksmith_Mid_T03
+# DT_Shared_Components_Blacksmith_Mid_T03 (437485622)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

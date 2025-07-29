@@ -1,4 +1,4 @@
-# DT_Pickup_Flower_T01_CorruptedFlower
+# DT_Pickup_Flower_T01_CorruptedFlower (-973237164)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

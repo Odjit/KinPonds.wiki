@@ -1,4 +1,4 @@
-# DT_Resource_Vein_Emery_Rare
+# DT_Resource_Vein_Emery_Rare (-10764975)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

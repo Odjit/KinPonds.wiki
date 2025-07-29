@@ -1,4 +1,4 @@
-# DT_Unit_Cursed_MonsterToad
+# DT_Unit_Cursed_MonsterToad (-1929056981)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

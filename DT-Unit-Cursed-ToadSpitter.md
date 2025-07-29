@@ -1,4 +1,4 @@
-# DT_Unit_Cursed_ToadSpitter
+# DT_Unit_Cursed_ToadSpitter (-929463755)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

@@ -1,4 +1,4 @@
-# DT_Unit_StrongBlade_Rank02
+# DT_Unit_StrongBlade_Rank02 (2115747457)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

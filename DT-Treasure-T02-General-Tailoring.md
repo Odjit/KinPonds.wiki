@@ -1,4 +1,4 @@
-# DT_Treasure_T02_General_Tailoring
+# DT_Treasure_T02_General_Tailoring (569386427)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

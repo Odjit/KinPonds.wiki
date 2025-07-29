@@ -1,4 +1,4 @@
-# DT_Shared_Breakable_General_T02_GloomrotSludgePool
+# DT_Shared_Breakable_General_T02_GloomrotSludgePool (-572859333)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

@@ -1,4 +1,4 @@
-# DT_Unit_VBlood_Bomber_Weapon
+# DT_Unit_VBlood_Bomber_Weapon (152807706)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

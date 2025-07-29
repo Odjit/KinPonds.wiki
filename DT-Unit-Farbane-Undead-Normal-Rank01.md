@@ -1,4 +1,4 @@
-# DT_Unit_Farbane_Undead_Normal_Rank01
+# DT_Unit_Farbane_Undead_Normal_Rank01 (875214906)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

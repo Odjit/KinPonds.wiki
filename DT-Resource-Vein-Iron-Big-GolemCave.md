@@ -1,4 +1,4 @@
-# DT_Resource_Vein_Iron_Big_GolemCave
+# DT_Resource_Vein_Iron_Big_GolemCave (276382997)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

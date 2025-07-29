@@ -1,4 +1,4 @@
-# DT_Pickup_T03_SilkWorm
+# DT_Pickup_T03_SilkWorm (-147563786)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

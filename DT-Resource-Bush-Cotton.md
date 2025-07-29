@@ -1,4 +1,4 @@
-# DT_Resource_Bush_Cotton
+# DT_Resource_Bush_Cotton (559901153)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

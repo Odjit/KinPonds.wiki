@@ -1,4 +1,4 @@
-# DT_Unit_StrongBlade_Mantrap
+# DT_Unit_StrongBlade_Mantrap (1387969144)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

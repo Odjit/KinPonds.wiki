@@ -1,4 +1,4 @@
-# DT_Unit_Undead_TombSummon_Skeleton
+# DT_Unit_Undead_TombSummon_Skeleton (-473107370)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

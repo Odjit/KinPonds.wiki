@@ -1,4 +1,4 @@
-# DT_Unit_Cursed_Worm
+# DT_Unit_Cursed_Worm (1676869781)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

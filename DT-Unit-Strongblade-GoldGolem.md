@@ -1,4 +1,4 @@
-# DT_Unit_Strongblade_GoldGolem
+# DT_Unit_Strongblade_GoldGolem (806336876)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

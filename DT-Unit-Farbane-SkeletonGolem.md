@@ -1,4 +1,4 @@
-# DT_Unit_Farbane_SkeletonGolem
+# DT_Unit_Farbane_SkeletonGolem (-644899121)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

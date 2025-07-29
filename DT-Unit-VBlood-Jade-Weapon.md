@@ -1,4 +1,4 @@
-# DT_Unit_VBlood_Jade_Weapon
+# DT_Unit_VBlood_Jade_Weapon (-847478692)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

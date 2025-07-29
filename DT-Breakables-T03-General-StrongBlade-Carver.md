@@ -1,4 +1,4 @@
-# DT_Breakables_T03_General_StrongBlade_Carver
+# DT_Breakables_T03_General_StrongBlade_Carver (-2036294154)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

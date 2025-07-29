@@ -1,4 +1,4 @@
-# DT_Treasure_T03_General_Cursed
+# DT_Treasure_T03_General_Cursed (1593152159)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

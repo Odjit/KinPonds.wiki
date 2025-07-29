@@ -1,4 +1,4 @@
-# DT_Storage_T03_General_StrongBlade_Bastion
+# DT_Storage_T03_General_StrongBlade_Bastion (731944206)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

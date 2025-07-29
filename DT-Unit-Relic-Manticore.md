@@ -1,4 +1,4 @@
-# DT_Unit_Relic_Manticore
+# DT_Unit_Relic_Manticore (-2091539428)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

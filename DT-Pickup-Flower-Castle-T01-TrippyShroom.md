@@ -1,4 +1,4 @@
-# DT_Pickup_Flower_Castle_T01_TrippyShroom
+# DT_Pickup_Flower_Castle_T01_TrippyShroom (-350961298)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

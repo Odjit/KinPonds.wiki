@@ -1,4 +1,4 @@
-# DT_Breakables_T03_General_StrongBlade
+# DT_Breakables_T03_General_StrongBlade (-783470863)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

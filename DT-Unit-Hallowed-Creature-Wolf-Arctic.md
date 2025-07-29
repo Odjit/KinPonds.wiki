@@ -1,4 +1,4 @@
-# DT_Unit_Hallowed_Creature_Wolf_Arctic
+# DT_Unit_Hallowed_Creature_Wolf_Arctic (1378499548)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

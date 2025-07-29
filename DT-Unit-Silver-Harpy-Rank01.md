@@ -1,4 +1,4 @@
-# DT_Unit_Silver_Harpy_Rank01
+# DT_Unit_Silver_Harpy_Rank01 (226592651)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

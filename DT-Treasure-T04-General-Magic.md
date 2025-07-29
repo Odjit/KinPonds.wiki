@@ -1,4 +1,4 @@
-# DT_Treasure_T04_General_Magic
+# DT_Treasure_T04_General_Magic (1053354224)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

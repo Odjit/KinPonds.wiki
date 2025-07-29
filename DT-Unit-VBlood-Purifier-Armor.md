@@ -1,4 +1,4 @@
-# DT_Unit_VBlood_Purifier_Armor
+# DT_Unit_VBlood_Purifier_Armor (-115385631)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

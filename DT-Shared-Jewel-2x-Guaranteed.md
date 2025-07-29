@@ -1,4 +1,4 @@
-# DT_Shared_Jewel_2x_Guaranteed
+# DT_Shared_Jewel_2x_Guaranteed (-289953654)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

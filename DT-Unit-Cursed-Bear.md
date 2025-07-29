@@ -1,4 +1,4 @@
-# DT_Unit_Cursed_Bear
+# DT_Unit_Cursed_Bear (-1703387309)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

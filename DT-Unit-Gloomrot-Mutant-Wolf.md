@@ -1,4 +1,4 @@
-# DT_Unit_Gloomrot_Mutant_Wolf
+# DT_Unit_Gloomrot_Mutant_Wolf (-573603385)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

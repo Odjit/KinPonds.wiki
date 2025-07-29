@@ -1,4 +1,4 @@
-# DT_Shared_Legendary_VBlood_T06_ShardBoss
+# DT_Shared_Legendary_VBlood_T06_ShardBoss (-1004742940)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

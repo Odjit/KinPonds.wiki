@@ -1,4 +1,4 @@
-# DT_Shared_Legendary_VBlood_GateBoss_Primal
+# DT_Shared_Legendary_VBlood_GateBoss_Primal (2136385388)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

@@ -1,4 +1,4 @@
-# DT_Pickup_Flower_T01_FireBlossom
+# DT_Pickup_Flower_T01_FireBlossom (-1862897619)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

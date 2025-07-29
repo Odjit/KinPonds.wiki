@@ -1,4 +1,4 @@
-# DT_Pickup_Flower_T01_Cotton
+# DT_Pickup_Flower_T01_Cotton (313292892)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

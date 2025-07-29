@@ -1,4 +1,4 @@
-# DT_Shared_Legendary_VBlood_GateBoss_Major
+# DT_Shared_Legendary_VBlood_GateBoss_Major (1057873848)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

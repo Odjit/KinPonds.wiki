@@ -1,4 +1,4 @@
-# DT_Resource_Vein_Rock_General
+# DT_Resource_Vein_Rock_General (2009635259)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

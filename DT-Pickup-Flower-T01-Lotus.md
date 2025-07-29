@@ -1,4 +1,4 @@
-# DT_Pickup_Flower_T01_Lotus
+# DT_Pickup_Flower_T01_Lotus (-1937852201)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

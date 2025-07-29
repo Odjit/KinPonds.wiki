@@ -1,4 +1,4 @@
-# DT_Breakables_T03_General_StrongBlade_EmeryCrate
+# DT_Breakables_T03_General_StrongBlade_EmeryCrate (-1160939688)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

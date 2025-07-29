@@ -1,4 +1,4 @@
-# DT_Shared_Legendary_Units_EndGame_Low
+# DT_Shared_Legendary_Units_EndGame_Low (-663779931)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

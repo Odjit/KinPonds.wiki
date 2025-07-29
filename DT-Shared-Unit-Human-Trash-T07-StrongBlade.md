@@ -1,4 +1,4 @@
-# DT_Shared_Unit_Human_Trash_T07_StrongBlade
+# DT_Shared_Unit_Human_Trash_T07_StrongBlade (2006825601)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

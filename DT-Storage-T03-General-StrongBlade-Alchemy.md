@@ -1,4 +1,4 @@
-# DT_Storage_T03_General_StrongBlade_Alchemy
+# DT_Storage_T03_General_StrongBlade_Alchemy (-152514359)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

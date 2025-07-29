@@ -1,4 +1,4 @@
-# DT_Unit_Undead_TombSummon_Ghoul
+# DT_Unit_Undead_TombSummon_Ghoul (-1373492135)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

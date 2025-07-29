@@ -1,4 +1,4 @@
-# DT_Resource_Vein_Iron_Rare
+# DT_Resource_Vein_Iron_Rare (1813396962)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

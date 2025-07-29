@@ -1,4 +1,4 @@
-# DT_Shared_Treasure_Carriage_T01_Bandit
+# DT_Shared_Treasure_Carriage_T01_Bandit (881815799)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

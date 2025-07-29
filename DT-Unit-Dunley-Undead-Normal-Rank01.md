@@ -1,4 +1,4 @@
-# DT_Unit_Dunley_Undead_Normal_Rank01
+# DT_Unit_Dunley_Undead_Normal_Rank01 (-1252580640)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

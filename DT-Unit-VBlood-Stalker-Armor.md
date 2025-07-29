@@ -1,4 +1,4 @@
-# DT_Unit_VBlood_Stalker_Armor
+# DT_Unit_VBlood_Stalker_Armor (1084892181)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

@@ -1,4 +1,4 @@
-# DT_Unit_Relic_Behemoth
+# DT_Unit_Relic_Behemoth (845132690)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

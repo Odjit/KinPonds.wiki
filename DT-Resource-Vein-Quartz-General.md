@@ -1,4 +1,4 @@
-# DT_Resource_Vein_Quartz_General
+# DT_Resource_Vein_Quartz_General (643205912)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

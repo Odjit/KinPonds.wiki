@@ -1,4 +1,4 @@
-# DT_Pickup_Flower_Castle_T01_HellsClarion
+# DT_Pickup_Flower_Castle_T01_HellsClarion (1744933600)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

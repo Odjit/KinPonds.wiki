@@ -1,4 +1,4 @@
-# DT_Resource_Vein_Silver_Gem_T03
+# DT_Resource_Vein_Silver_Gem_T03 (-1812650972)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

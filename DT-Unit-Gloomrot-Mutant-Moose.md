@@ -1,4 +1,4 @@
-# DT_Unit_Gloomrot_Mutant_Moose
+# DT_Unit_Gloomrot_Mutant_Moose (302238558)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

@@ -1,4 +1,4 @@
-# DT_Treasure_T03_General_Blacksmith
+# DT_Treasure_T03_General_Blacksmith (1287012928)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

@@ -1,4 +1,4 @@
-# DT_Unit_Gloomrot_Mech_Rank01
+# DT_Unit_Gloomrot_Mech_Rank01 (825228519)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

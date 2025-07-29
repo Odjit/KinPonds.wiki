@@ -1,4 +1,4 @@
-# DT_Shared_Jewel_Storage_1x_Low
+# DT_Shared_Jewel_Storage_1x_Low (-151875199)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

@@ -1,4 +1,4 @@
-# DT_Resource_Vein_Mech_Rare
+# DT_Resource_Vein_Mech_Rare (-345957318)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

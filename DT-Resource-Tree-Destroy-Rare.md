@@ -1,4 +1,4 @@
-# DT_Resource_Tree_Destroy_Rare
+# DT_Resource_Tree_Destroy_Rare (780274462)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables

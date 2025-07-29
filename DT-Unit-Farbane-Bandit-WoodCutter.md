@@ -1,4 +1,4 @@
-# DT_Unit_Farbane_Bandit_WoodCutter
+# DT_Unit_Farbane_Bandit_WoodCutter (-1244119862)
 
 ## Legend
 - 🎲 **Drop Groups** - Contains nested drop tables
